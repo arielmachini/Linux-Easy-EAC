@@ -4,7 +4,19 @@
 
 Scripts que simplifican el proceso de configuración inicial—y, opcionalmente, su posterior reversión—de **Easy Anti-Cheat Linux v2** en Ubuntu ≤ 26.04 o distribuciones derivadas, tales como Linux Mint. Ideal para quienes prefieren no escribir comandos complicados en la terminal.
 
-## Modo de uso
+💡 **Nota:** Ambos scripts fueron testeados en una computadora con **Linux Mint 22.3**, una distribución basada en Ubuntu 24.04.
+
+## Configuración rápida
+
+**Recomendada**. Permite ejecutar cualquiera de los scripts **con un solo comando**.
+
+#### 🧑‍💻 Opción 1: Aplicar la configuración requerida por EAC v2
+`curl -fsS https://raw.githubusercontent.com/arielmachini/Linux-Easy-EAC/refs/heads/main/eac-activar.sh | sudo bash`
+
+#### 🗑️ Opción 2: Revertir los cambios realizados
+`curl -fsS https://raw.githubusercontent.com/arielmachini/Linux-Easy-EAC/refs/heads/main/eac-desactivar.sh | sudo bash`
+
+## Configuración manual
 
 1. Descargar la última versión de los scripts: [github.com/arielmachini/Linux-Easy-EAC-Setup/releases/latest](https://github.com/arielmachini/Linux-Easy-EAC-Setup/releases/latest)
 2. Descomprimir el archivo *.tar.gz* y abrir una terminal **dentro del directorio** donde se encuentran los scripts
@@ -12,8 +24,6 @@ Scripts que simplifican el proceso de configuración inicial—y, opcionalmente,
     - **Para aplicar la configuración requerida por EAC v2:** `sudo ./eac-activar.sh`
     - **Para revertir los cambios realizados:** `sudo ./eac-desactivar.sh`
 4. **Reiniciar** la computadora para que los cambios se vean reflejados
-
-💡 **Nota:** Ambos scripts fueron testeados en una computadora con **Linux Mint 22.3**, una distribución basada en Ubuntu 24.04.
 
 ### Importante
 
