@@ -8,7 +8,7 @@ Scripts que simplifican el proceso de configuración inicial—y, opcionalmente,
 
 ## Configuración rápida
 
-**Recomendada**. Permite ejecutar cualquiera de los scripts **con un solo comando**.
+**Recomendada**. Permite ejecutar cualquiera de los scripts **con un solo comando** desde una terminal.
 
 #### 🧑‍💻 Opción 1: Aplicar la configuración requerida por EAC v2
 `curl -fsS https://raw.githubusercontent.com/arielmachini/Linux-Easy-EAC/refs/heads/main/eac-activar.sh | sudo bash`
